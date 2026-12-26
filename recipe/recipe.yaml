@@ -34,7 +34,6 @@ requirements:
     - thrift >=0.10.0
     - thrift_sasl >=0.1.0
     # end pyhive[hive-pure-sasl]
-    - jmespath >=0.7.0
 tests:
   - python:
       imports:
